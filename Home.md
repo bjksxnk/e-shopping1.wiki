@@ -8,7 +8,12 @@ This is our agile project,our group is No.17
 * Mccree
 
 ### Stakeholder register
-
+| Name | Title | Role | Power (H/L) | Interest (H/L)| requirement |communication|
+--------|--------|--------|-----|-----|---------------------|--------|
+JinLin Xiao |Creditor| Web developer | L | H |Knowing some basic knowledge, distinguishing between static and dynamic programming, the front-end aspects and learning HTML, XHTML, CSS, JavaScript |Weekly Wechat
+LyuYan Song | Security Manager |Project manager | H | H |Coordinating and managing resources for project. Conducting weekly meetings to inform team about planning and updating |Daily Wechat
+JiaZhen Lin |Investor| System analyst | H | H | Having tough information technology knowledge, not only knowing the development direction of computer technology, but also having a knowledge of management science |Weekly QQ
+KeYi Chen| CEO | UX designer | H | L | Be familiar with Psychology, Sociology, Human-computer interaction, Industrial design | Monthly Wechat
 
 # Persona
 
