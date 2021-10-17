@@ -16,8 +16,9 @@ JiaZhen Lin |Investor| System analyst | H | H | Having tough information technol
 KeYi Chen| CEO | UX designer | H | L | Be familiar with Psychology, Sociology, Human-computer interaction, Industrial design | Monthly Wechat
 
 # Persona
-
-
+[persona](https://sm.ms/image/2U8He6OcPNAMFWp)
+[persona](https://sm.ms/image/m9N4eB3fj15vzEq)
+[persona](https://sm.ms/image/eXdNDfpUxbnwykv)
 ## Resource list
 |Deliverables|--| Resource name | Amout of resources | Cost |
 |--|--|--|--|--|
