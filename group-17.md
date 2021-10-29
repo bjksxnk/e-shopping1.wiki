@@ -1,0 +1,3 @@
+|**ID** |**Date raised**|**Risk description**|**Likelihood of the risk occurring**|Impact if the risk occurs|**Severity**  |**Owner**|**Mitigating action**|**Status** |**Useful resources**|
+|------|-----|-----|------|-----|-----|------|-----|-----|------|
+|Alisa|`'10-29-2021'`            |'Project objectives are uncertain and requirements boundaries are blurred. Contracts and audits are too long to start on time'            |High|High|High|Project Manager|`'Formulate relevant management methods and use administrative means to ensure that employees must use the system after implementation in the future'`            |'open'            |teamwork and operation|
